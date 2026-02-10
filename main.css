@@ -44,3 +44,9 @@ canvas{
   letter-spacing:.35em;
   opacity:.45;
 }
+
+@keyframes fade{
+  0%{opacity:0; transform:translate(-50%,-50%) scale(.98);}
+  15%{opacity:1;}
+  100%{opacity:0; transform:translate(-50%,-90%) scale(1.02);}
+}
